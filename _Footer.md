@@ -9,6 +9,5 @@ It is for people who share food simply giving it away due to different reasons a
 
 * searsh and take advantage of other users ' offers
 
-* 
  
 
